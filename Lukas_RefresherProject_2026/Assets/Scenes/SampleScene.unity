@@ -294,11 +294,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 68076216}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 720b0ba4be6adcf44979b7d17dd225e8, type: 3}
+  m_Script: {fileID: 11500000, guid: e2b82518c66fcf74c940d395953a22fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   movement_speed: 5
-  rotation_speed: 1000
+  rotation_speed: 500
   gravity_multipier: 2
   Jump_force: 10
 --- !u!1 &251957707
@@ -313,7 +313,6 @@ GameObject:
   - component: {fileID: 251957710}
   - component: {fileID: 251957709}
   - component: {fileID: 251957708}
-  - component: {fileID: 251957712}
   - component: {fileID: 251957713}
   m_Layer: 0
   m_Name: coin (3)
@@ -411,19 +410,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 46.536, z: 0}
---- !u!114 &251957712
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 251957707}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 667ab823b31488241805c37b159e3089, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  restartRefrence: {fileID: 1434614496}
 --- !u!54 &251957713
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1117,7 +1103,6 @@ GameObject:
   - component: {fileID: 1045793230}
   - component: {fileID: 1045793229}
   - component: {fileID: 1045793228}
-  - component: {fileID: 1045793232}
   - component: {fileID: 1045793233}
   m_Layer: 0
   m_Name: coin (2)
@@ -1215,19 +1200,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 89.022, z: 0}
---- !u!114 &1045793232
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1045793227}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 667ab823b31488241805c37b159e3089, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  restartRefrence: {fileID: 1434614496}
 --- !u!54 &1045793233
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1508,7 +1480,7 @@ GameObject:
   - component: {fileID: 1250739476}
   - component: {fileID: 1250739475}
   m_Layer: 0
-  m_Name: Cube
+  m_Name: PlayerNose
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1691,7 +1663,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1434614497}
-  - component: {fileID: 1434614496}
   m_Layer: 0
   m_Name: gamemanager
   m_TagString: Untagged
@@ -1699,22 +1670,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1434614496
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1434614495}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 057a613aeb905194c864eda52555b805, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  point: 0
-  textVariable: {fileID: 1147586716}
-  wintext: {fileID: 271453236}
-  winscreen: {fileID: 1563014933}
 --- !u!4 &1434614497
 Transform:
   m_ObjectHideFlags: 0
@@ -1818,7 +1773,6 @@ GameObject:
   - component: {fileID: 1780886436}
   - component: {fileID: 1780886435}
   - component: {fileID: 1780886434}
-  - component: {fileID: 1780886438}
   - component: {fileID: 1780886439}
   m_Layer: 0
   m_Name: coin
@@ -1916,19 +1870,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 89.022, z: 0}
---- !u!114 &1780886438
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1780886433}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 667ab823b31488241805c37b159e3089, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  restartRefrence: {fileID: 1434614496}
 --- !u!54 &1780886439
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1968,7 +1909,6 @@ GameObject:
   - component: {fileID: 1913685344}
   - component: {fileID: 1913685343}
   - component: {fileID: 1913685342}
-  - component: {fileID: 1913685346}
   - component: {fileID: 1913685347}
   m_Layer: 0
   m_Name: coin (1)
@@ -2066,19 +2006,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 89.022, z: 0}
---- !u!114 &1913685346
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1913685341}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 667ab823b31488241805c37b159e3089, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  restartRefrence: {fileID: 1434614496}
 --- !u!54 &1913685347
 Rigidbody:
   m_ObjectHideFlags: 0
